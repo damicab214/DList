@@ -1,0 +1,16 @@
+# Build
+cmake-build-*/
+build/
+*.o
+*.a
+*.so
+*.dylib
+DList
+
+# Logs
+log/
+*.dat
+
+# IDE
+.idea/
+*.iml
